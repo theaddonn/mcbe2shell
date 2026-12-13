@@ -1,0 +1,22 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "mcbe-oreui2shell",
+    "description": "mcbe-oreui2shell",
+    "uuid": "03a9e3e0-2654-4e57-a759-37cd3a318f13",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 13, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "mcbe-oreui2shell",
+      "uuid": "81d25892-b1f8-4633-b541-2dd1604f6433",
+      "version": [1, 0, 0]
+    }
+  ],
+  "metadata": {
+    "authors": ["Lucy Olbrich"]
+  },
+  "capabilities": ["experimental_custom_ui"]
+}
