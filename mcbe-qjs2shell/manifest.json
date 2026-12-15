@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "mcbe-qjs2shell",
+    "description": "mcbe-qjs2shell",
+    "uuid": "a37aa9d3-0aa4-4382-970e-3f1cf06a1cfa",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "f45954fc-eb7b-494b-b100-44125c2b344f",
+      "entry": "scripts/main.js",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [{ "module_name": "@minecraft/server", "version": "2.4.2" }],
+  "metadata": {
+    "authors": ["Lucy Olbrich"]
+  }
+}
